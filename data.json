@@ -1,0 +1,36 @@
+{
+  "title": "Audio-to-MIDI Conversion & DAW Import Specifications Reference",
+  "headers": [
+    "DAW / Workflow",
+    "Supported MIDI Format",
+    "Recommended Input Audio",
+    "Best Quantize Grid"
+  ],
+  "rows": [
+    [
+      "FL Studio Piano Roll",
+      "Standard MIDI (.mid Type 0/1)",
+      "Dry piano/lead WAV or 320k MP3",
+      "1/16 step"
+    ],
+    [
+      "Ableton Live Session",
+      "Standard MIDI (.mid)",
+      "Clean mono/poly stem, -1 dB peak",
+      "1/16 or 1/8T"
+    ],
+    [
+      "Logic Pro X",
+      "Standard MIDI (.mid)",
+      "44.1 kHz / 48 kHz stereo/mono",
+      "Smart Quantize"
+    ],
+    [
+      "MuseScore / Notation",
+      "Standard MIDI (.mid)",
+      "Steady BPM recording",
+      "1/8 or 1/16"
+    ]
+  ],
+  "tool": "https://fastmp3tomidi.com/"
+}

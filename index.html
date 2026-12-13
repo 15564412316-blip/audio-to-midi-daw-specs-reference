@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Audio-to-MIDI Conversion & DAW Import Specifications Reference</title>
+  <meta name="description" content="Open producer reference comparing MP3/WAV/FLAC input specs, polyphonic pitch detection ranges, and MIDI import workflows across Ableton, FL Studio, and Logic Pro.">
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111827;background:#ffffff;}
+    h1{font-size:1.85rem;margin-bottom:0.5rem;}
+    .lead{color:#4b5563;font-size:1.05rem;margin-bottom:1.5rem;}
+    table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;}
+    th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;}
+    th{background:#f9fafb;font-weight:600;}
+    .card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:18px 20px;margin-top:24px;}
+    a{color:#1d4ed8;text-decoration:underline;}
+    footer{margin-top:36px;font-size:0.85rem;color:#6b7280;}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Audio-to-MIDI Conversion & DAW Import Specifications Reference</h1>
+    <p class="lead">Open producer reference comparing MP3/WAV/FLAC input specs, polyphonic pitch detection ranges, and MIDI import workflows across Ableton, FL Studio, and Logic Pro.</p>
+    <table>
+      <thead><tr><th>DAW / Workflow</th><th>Supported MIDI Format</th><th>Recommended Input Audio</th><th>Best Quantize Grid</th></tr></thead>
+      <tbody><tr><td>FL Studio Piano Roll</td><td>Standard MIDI (.mid Type 0/1)</td><td>Dry piano/lead WAV or 320k MP3</td><td>1/16 step</td></tr><tr><td>Ableton Live Session</td><td>Standard MIDI (.mid)</td><td>Clean mono/poly stem, -1 dB peak</td><td>1/16 or 1/8T</td></tr><tr><td>Logic Pro X</td><td>Standard MIDI (.mid)</td><td>44.1 kHz / 48 kHz stereo/mono</td><td>Smart Quantize</td></tr><tr><td>MuseScore / Notation</td><td>Standard MIDI (.mid)</td><td>Steady BPM recording</td><td>1/8 or 1/16</td></tr></tbody>
+    </table>
+    <div class="card">
+      <h2>Interactive Tool &amp; Live Reference</h2>
+      <p>For cleanest MIDI note extraction, trim silence and avoid heavy reverb tails. Convert MP3 and WAV recordings to clean MIDI right in the browser at FastMP3toMIDI.</p>
+      <p><strong>Primary Tool:</strong> <a href="https://fastmp3tomidi.com/">FastMP3toMIDI Online Converter</a></p>
+      <p><strong>Related Resources:</strong> <a href="https://fastmp3tomidi.com/">Free Browser MP3 & WAV to MIDI Converter</a></p>
+    </div>
+  </main>
+  <footer>Open CC-BY-4.0 reference data maintained for creators and developers. Last updated 2026-12-13.</footer>
+</body>
+</html>
